@@ -1,6 +1,10 @@
-# Pathsolo
+# Pathsolo · GitHub Actions path filter coverage
 
 **Your PR ran CI. Would its files still select the same workflows if changed alone?**
+
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#pathsolo) · [Downloads](https://github.com/abdallah-mosulhy/pathsolo/releases/latest) · No sign-in
+
+[![shared/date.py → Remove shared/** → No solo trigger](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#pathsolo)
 
 Review GitHub Actions `paths` and `paths-ignore` edits against all tracked paths at two commits. See lost matches, the exact rules involved and another file in the same diff that could explain a successful run.
 
@@ -85,3 +89,8 @@ python -m unittest -v
 Tests use temporary Git repositories, divergent branches, dirty working trees, aliases, Unicode names, explicit contracts and 1,024 generated comparisons against an independent wildcard matcher.
 
 [MIT license](LICENSE)
+
+## Related tools
+
+- [Actions Gap Map](https://github.com/abdallah-mosulhy/actions-gap-map) — See where time goes between GitHub Actions jobs.
+- [Case Origin](https://github.com/abdallah-mosulhy/case-origin) — Trace a case-sensitive filename conflict back to a Git commit.
